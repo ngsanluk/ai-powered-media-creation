@@ -25,7 +25,6 @@ This tutorial introduces a comprehensive approach to creating multimedia content
 | `CTRL` + `V`      | Paste copied text                                   |
 | `WIN` + `D`       | Show Windows Desktop                                |
 | `CTRL` + `F`      | Search on the current page                          |
-| `ALT` + `=`       | Insert / Edit LaTex                                 |
 
 # Popular GenAI Tools
 
@@ -36,30 +35,43 @@ To open the following AI tools in a **NEW** browser tab, hold `CTRL` (`CMD` on M
 - [Gemini](https://gemini.google.com) - Google Gemini is a powerful, multimodal large language model developed by Google that can understand and process a wide range of information, including text, images, canvas (apps),audio, and video.
 - [Perplexity](https://www.perplexity.ai) - AI search engine that provides concise answers with sources.
 - [Microsoft Copilot](https://copilot.microsoft.com/) - Free Microsoft AI assisant.
+- [Microsoft 365 Copilot](https://m365.cloud.microsoft/) - AI assistant integrated into Microsoft 365 apps.
 - [Grok](https://grok.com) - AI tool for generating text and code.
 - [Poe](https://poe.com) - Platform to access multiple AI models in one place.
 - [Qwen](https://chat.qwen.ai) - Conversational AI for various tasks
 - [Doubao](https://www.doubao.com) - Conversational AI for various tasks
 - [DeepSeek](https://www.deepseek.com) - Conversational AI for various tasks (**NOT** a multi-modal tool)
-- [VisualGPT](https://visualgpt.io) - Photo Editor with AI / Image Generation
+
 - [LMArena](https://lmarena.ai) - Compare and explore different large language models.
 - [Notion AI](https://www.notion.com) - Note-taking and productivity app with AI features.
-- [Napkin AI](https://www.napkin.ai/) - The visual AI for business storytelling.
+
+# Design Tools
+
 - [Canva](https://www.canva.com) - Graphic design platform with AI-powered tools. Great for PowerPoint Generation.
+- [Napkin AI](https://www.napkin.ai/) - The visual AI for business storytelling.
+- [newarc](https://www.newarc.ai/) - AI-powered fashion creative platform.
 
-# More on Popular AI Tools
+# Image Generation/Editing Tools
 
-- [Microsoft 365 Copilot](https://m365.cloud.microsoft/) - AI assistant integrated into Microsoft 365 apps.
+- [VisualGPT](https://visualgpt.io) - Photo Editor with AI / Image Generation
+- [Yeri AI](https://yeri.ai/) - Open-source image generation model. Previously know as Stablediffusion.
+- [ideogram](https://ideogram.ai/) - AI-powered image generation platform.
+
+# Speech Synthesis / Audio Editing Tools
+
 - [narakeet](https://www.narakeet.com/languages/chinese-text-to-speech/) - Easily Create Voiceovers Using Realistic Text to Speech
 - [ElevenLabs](https://elevenlabs.io) - AI-powered text-to-speech platform.
 - [Cleanvoice AI](https://cleanvoice.ai) - Audio editing tool that removes filler words, stutters, and long pauses from audio recordings.
-- [Yeri AI](https://yeri.ai/) - Open-source image generation model. Previously know as Stablediffusion.
+
+# Video Generation Tools
+
 - [Kling AI](https://app.klingai.com) - AI-powered video creation platform.
 - [Hailuo AI](https://hailuoai.video) - AI-powered video creation platform.
 - [Runway](https://runwayml.com) - AI-powered video editing and creation
-- [newarc](https://www.newarc.ai/) - AI-powered fashion creative platform.
+
+# 3D Tools
+
 - [Tripoai](https://studio.tripo3d.ai) - AI-powered 3D content creation platform.
-- [ideogram](https://ideogram.ai/) - AI-powered image generation platform.
 
 # Other Tech Tools for Teaching & Learning
 
