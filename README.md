@@ -278,6 +278,8 @@ generate a chinese ink paiting of ancient chinese city next to a river. show bus
 
 ---
 
+# Image Generation Prompting Ingredients
+
 To write effective prompts for images generation, consider the following elements:
 
 - Subject
@@ -286,11 +288,31 @@ To write effective prompts for images generation, consider the following element
 - Style
 - Lighting
 
-| Element                                                                      |                       | Prompt                                                                                                                                                              |
-| ---------------------------------------------------------------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Subject** <br>**Background**<br>**Adjective**<br>**Style**<br>**Lighting** | →<br>→<br>→<br>→<br>→ | Generate a picture of a cat <br> sitting on a sofa. Behind is a window with curtain. <br>The cat is white. <br>Make the style realistic. <br>Use dramatic lighting. |
+---
+
+**Bad Prompt**:
+
+```
+Generate a picture of a cat
+```
+
+You might be expecting a white cat, yet AI gives you black cat. Why? Because the prompt is too vague. You need to provide more details to guide the AI in generating the desired image.
+
+---
+
+**Good Prompt**:
+
+```
+Subject 	→ Generate a picture of a cat
+Background 	→ sitting on a sofa. Behind is a window with curtain.
+Adjective 	→ The cat is white.
+Style 		→ Make the style realistic.
+Lighting	→ Use dramatic lighting.
+```
 
 ![](./images/cat-good-prompt.jpg)
+
+---
 
 ## Image-to-Image Editing
 
@@ -316,3 +338,13 @@ You can also feed image as style reference and instruct Gemini to use it as targ
 ## Reverse Engineering
 
 In Visual GPT, you can use the "Reverse Engineering" feature to analyze an image and understand how it was created. This can help you learn about different styles and techniques used in image generation, allowing you to replicate or modify them in your own projects.
+
+# Photo / Video / Icon Stock Libraries
+
+Images/Video generation tools are slow and expensive. Sometimes, it is more efficient to use free stock photo/video/icon libraries.
+
+- [Unsplash](https://unsplash.com) - Free high-quality photos.
+- [Pexels](https://www.pexels.com) - Free stock photos and videos.
+- [Magnific](https://www.magnific.com/app) - Free vectors, stock photos, PSD, and icons.
+- [Icons8](https://icons8.com) - Free icons and images.
+- [Flaticon](https://www.flaticon.com) - Free icons in various formats.
