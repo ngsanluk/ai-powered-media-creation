@@ -300,3 +300,7 @@ Set the scene in home studio
 ## Image as Style Reference
 
 You can also feed image as style reference and instruct Gemini to use it as target style to edit your own image in the same style.
+
+## Reverse Engineering
+
+In Visual GPT, you can use the "Reverse Engineering" feature to analyze an image and understand how it was created. This can help you learn about different styles and techniques used in image generation, allowing you to replicate or modify them in your own projects.
