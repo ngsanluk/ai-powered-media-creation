@@ -339,6 +339,98 @@ You can also feed image as style reference and instruct Gemini to use it as targ
 
 In Visual GPT, you can use the "Reverse Engineering" feature to analyze an image and understand how it was created. This can help you learn about different styles and techniques used in image generation, allowing you to replicate or modify them in your own projects.
 
+# Visual Designs Generation
+
+**Tools**
+
+- [Canva](https://www.canva.com) - Graphic design platform with AI-powered tools.
+- [Napkin AI](https://www.napkin.ai/) - Turn texts into visual designs.
+- [newarc](https://www.newarc.ai/) - AI-powered fashion creative platform.
+
+## Getting Familiar with Canva User Interface
+
+![](https://content-management-files.canva.com/3fabe0c0-4a3c-4e31-b37c-53b68047b7e4/UI-Design_how-to2x.png?resize-format=auto&resize-quality=70)
+
+Canva's user interface is intuitive and user-friendly. Here are some key components to get you started:
+
+**Main Navigation Bar**: Located at the top of the screen, this bar provides access to various features such as templates, elements, text, and uploads.
+
+![](./images/canva-main-nav.png)
+
+**Design Tool Bar**: When you are working on a design, this toolbar appears on the top of the canvas, offering options to customize your design elements, including color, font, size, and alignment.
+
+![](./images/canva-design-tool-bar.png)
+
+## Creating Social Media Graphics (Instagram, Facebook, LinkedIn)
+
+Focus: Contrast, modern aesthetics, and platform-appropriate typography.
+
+**Instagram Post for a Minimalist Skincare Brand**
+
+```
+A portrait Instagram post for a sustainable skincare brand. Use a minimalist design style with an earthy tone color palette (sage green, beige, and warm white). Features clean layout, ample white space, and a serif font for the main title to evoke a premium, calm feel.
+```
+
+Use the prompt above in Canva AI, you will be able to generate designs similar to below.
+
+![](./images/example-1.1.png)
+
+---
+
+## Creating Marketing & Promotional Material (Flyers, Posters, Business Cards)
+
+Focus: Visual hierarchy, mood creation, and branding basics.
+
+**Flyer for a Local Farmers Market**
+
+```
+An A4 flyer for a community weekend farmers market. Style: Rustic and organic. Use a color palette of olive green, warm gold, and textured brown. Use a friendly, slightly rounded slab-serif font for the headers to give a welcoming, handcrafted feel.
+```
+
+Use the prompt above in Canva AI, you will be able to generate designs similar to below.
+
+![](./images/example-2.1.png)
+
+---
+
+## Creating Professional & Business Documents (Presentations, Proposals, Resumes)
+
+Focus: Data readability, structure, and clean presentation formatting.
+
+**Pitch Deck Presentation for a Clean-Energy Startup**
+
+```
+A 5-slide presentation deck for a renewable energy startup. Style: Clean and corporate. Use a trustworthy color scheme of deep navy blue, bright mint green, and clean white. Feature high-readability with a prominent humanist sans-serif font (like Open Sans or Calibri style) for clear data delivery.
+```
+
+For presentation generation, you would have to prepare the content and structure of the slides, then use Canva AI to generate the visual design based on the prompt above.
+
+![](./images/example-3.1.png)
+
+---
+
+## Creating Digital Content & Web Assets (YouTube, Web Banners, Infographics)
+
+Focus: High-impact visibility, eye-catching focal points, and storytelling layout.
+
+**YouTube Thumbnail for a Travel Vlogger**
+
+```
+An eye-catching YouTube thumbnail about traveling in Japan. Style: Vibrant and high-energy. Use an ultra-bright color scheme featuring neon pink and deep purple gradients. Use an extra-bold, shadowed display font for the text overlay to ensure it is readable at small sizes.
+```
+
+Use the prompt above in Canva AI, you will be able to generate designs similar to below.
+
+![](./images/example-4.1.png)
+
+---
+
+## Exporting
+
+Reach out to the **Share** button at the top right corner of the Canva interface. From there, you can choose to download your design in various formats such as PNG, JPG, PDF, or even directly share it to social media platforms.
+
+![](./images/canva-export.png)
+
 # Photo / Video / Icon Stock Libraries
 
 Images/Video generation tools are slow and expensive. Sometimes, it is more efficient to use free stock photo/video/icon libraries.
