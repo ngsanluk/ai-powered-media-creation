@@ -431,7 +431,7 @@ Reach out to the **Share** button at the top right corner of the Canva interface
 
 ![](./images/canva-export.png)
 
-# Photo / Video / Icon Stock Libraries
+## Photo / Video / Icon Stock Libraries
 
 Images/Video generation tools are slow and expensive. Sometimes, it is more efficient to use free stock photo/video/icon libraries.
 
@@ -440,3 +440,214 @@ Images/Video generation tools are slow and expensive. Sometimes, it is more effi
 - [Magnific](https://www.magnific.com/app) - Free vectors, stock photos, PSD, and icons.
 - [Icons8](https://icons8.com) - Free icons and images.
 - [Flaticon](https://www.flaticon.com) - Free icons in various formats.
+
+# Speech Synthesing / Audio Editing
+
+![](https://www.narakeet.com/assets/howto/20230403-tts-announcements-poster-x304.png)
+
+Speech synthesis, also known as text-to-speech (TTS), is a technology that converts written text into spoken words. With AI-powered TTS tools, you can create natural-sounding audio from your text content, which can be useful for creating audio materials for audio podcasts, voiceovers, and accessibility features.
+
+**Tools**:
+
+- [narakeet](https://www.narakeet.com/languages/chinese-text-to-speech/) - Easily Create Voiceovers Using Realistic Text to Speech
+- [ElevenLabs](https://elevenlabs.io) - AI-powered text-to-speech platform.
+- [Cleanvoice AI](https://cleanvoice.ai) - Audio editing tool that removes filler words, stutters, and long pauses from audio recordings.
+
+For spoken Cantonese, you can use AI tools to convert written-form texts to spoken Cantonese form using the following prompt.
+
+```
+Covert the following written Chinese to Cantonese spoken script
+PASTE YOUR ORIGINAL TEXTS HERE
+```
+
+**Understand SSML (Speech Synthesis Markup Language)**
+SSML is an XML-based markup language that allows you to control the pronunciation, volume, and other aspects of text-to-speech output.
+
+![](https://developers.google.com/static/assistant/actions/images/ssml-simulator.png)
+
+# Music Generation
+
+![](https://lh3.googleusercontent.com/Yug82SxMB_Lkoh1cW_QSmupaA8IYlKVM4stIDTyH05eSbeW5fNg00LFWCbxkBaCmBHg2jkGg8wJ5MF0CE0m8P3Mntkf0gLnhvsay)
+
+Music generation is the process of creating original music tracks using AI algorithms. These tools can analyze existing music patterns and generate new compositions based on user-defined parameters such as genre, mood, tempo, and instrumentation. This technology can be used for creating background music for videos, games, or personal projects.
+
+**Tools**:
+
+- [Soundraw](https://soundraw.io/generate_music) - AI music generator that allows you to create original music tracks based on your preferences and needs.
+  ![](<https://cdn.prod.website-files.com/66220cdf3ea5b4c14cea0697/6646be55178b9d165b26eb78_TOP_en%20(4).png>)
+- [Suno AI](https://suno.ai/) - AI music generator that allows you to create original music tracks based on your preferences and needs.
+  ![](https://cdn-o.suno.com/studio-landing-page-stems.webp)
+- [MusicGPT](https://musicgpt.com/) - AI music generator that allows you to create original music tracks based on your preferences and needs.
+  ![](https://imagedelivery.net/IEMzXmjRvW0g933AN5ejrA/assetsbulletsitefiles-302fb3f1-e8fa-800e-8cb7-d120107e715c-attachmente218ba1b-abe9-4e4a-9d2a-8f4a120d5a3aframe_1618874129jpg/public)
+- [Gemini](https://gemini.google.com) - Google Gemini is a powerful, multimodal large language model developed by Google that can understand and process a wide range of information, including text, images, canvas (apps),audio, and video.
+  ![](https://lh3.googleusercontent.com/yCDxqJISeebCFYXnWGjPDymB_Cxsbtchhl-euH2F3dPP30K8F2WKbsgq3Ggh_p4t3PmlNJEZ-ZwxC1ZFy9y4o5W-Bed6-8cxeZEW=e365-pa-nu-s0)
+- [Doubao](https://www.doubao.com) - Conversational AI for various tasks
+
+## Music Generation Prompting Ingredients
+
+When creating a prompt for music generation, consider including the following elements:
+
+1. **Genre**: Specify the musical genre (e.g., jazz, classical, electronic).
+2. **Mood**: Define the emotional tone (e.g., happy, melancholic, energetic).
+3. **Tempo**: Indicate the speed of the music (e.g., slow, medium, fast).
+4. **Instruments**: List the instruments you want to include (e.g., piano, guitar, drums).
+5. **Style**: Describe the overall style or feel you're aiming for.
+
+## Sample Music Generation Prompts
+
+```
+A relaxed 90s-style lo-fi hip-hop beat. Features a dusty, crackling vinyl effect, a smooth and jazzy electric piano chord progression, and a laid-back, mellow drum groove. Perfect for studying or relaxing. Tempo: 75 BPM. Mood: nostalgic, cozy, and calm.
+```
+
+---
+
+```
+A high-energy, modern synth-pop track with a driving electronic bassline, bright 80s-style synthesizers, and an upbeat, danceable four-on-the-floor drum rhythm. Upbeat, celebratory, and infectious energy. Tempo: 120 BPM. Mood: euphoric, confident, and fun.
+```
+
+---
+
+```
+A sweeping, cinematic orchestral track for a sci-fi film. Starts with a quiet, mysterious ambient synth and slow strings, then builds up to a powerful, epic climax with heavy brass, driving percussion, and a sense of awe. Tempo: slow to fast build-up. Mood: wondrous, heroic, and grand.
+```
+
+---
+
+```
+A dark, futuristic synthwave track with a heavy, pulsating bassline, fast-paced retro drum machines, and neon-vibe lead synths. Reminiscent of a high-speed car chase through a rain-slicked cyberpunk city at night. Tempo: 110 BPM. Mood: gritty, intense, and driving.
+```
+
+---
+
+```
+一首用于科幻电影的、气势磅礴的交响乐曲。以安静、神秘的氛围合成器和舒缓的弦乐拉开序幕，随后逐渐增强，加入厚重的铜管乐、激昂的打击乐，最终推向一个充满震撼与敬畏感的史诗级高潮。节奏：由慢至快的渐强。情绪：惊叹、英雄主义、宏大。
+```
+
+# Video Generation
+
+Video generation is an exciting area of AI that allows users to create videos from text prompts or by feeding in still images. With AI video generation tools, students can bring their stories to life, create engaging content, and explore new ways of storytelling.
+
+![](https://cdn.seedance2.ai/examples/seedance2/poster/2-poster.webp)
+
+With AI video generation tools, creators can unleash their creativity and bring their ideas to life through videos. Without AI, a video shooting scene may take a team hours or days to set up, but with AI, it can be done in minutes.
+
+You can also try Gemini, Yeri and Qwen. They provide some free credits for users to try out the video generation features. The resolution will be low and the length is short, but it's a good start for creators to explore the possibilities of AI video generation.
+
+**Tools**:
+
+- [Gemini](https://gemini.google.com) - Google Gemini is a powerful, multimodal large language model developed by Google that can understand and process a wide range of information, including text, images, canvas (apps),audio, and video.
+- [Yeri AI](https://yeri.ai/) - Open-source image generation model. Previously know as Stablediffusion.
+- [Qwen](https://chat.qwen.ai) - Conversational AI for various tasks.
+- [Kling AI](https://app.klingai.com) - AI-powered video creation platform.
+- [Hailuo AI](https://hailuoai.video) - AI-powered video creation platform.
+- [Runway](https://runwayml.com) - AI-powered video editing and creation
+
+## Video Generation Prompting Ingredients
+
+When creating a prompt for video generation, consider including the following elements:
+
+1. **Scene Description**: A clear description of the scene you want to generate.
+2. **Characters**: Any characters that should be included in the video.
+3. **Action**: The actions that the characters should perform.
+4. **Setting**: The location or environment where the video takes place.
+5. **Mood/Style**: The overall mood or style you want to convey (e.g., realistic, cartoonish, dramatic).
+
+## A Simple Video Generation Prompt
+
+```
+A futuristic cityscape at night with flying cars and neon lights. The scene is set in a cyberpunk world with a dark, moody atmosphere.
+```
+
+![](./images/video-gen-example-1.jpeg)
+
+## Embracing Camera Language
+
+To create effective AI-generated videos, treat your prompt like a director’s instruction. A high-quality prompt typically follows this structure: **[Camera Movement/Angle]** + **[Subject Description]** + **[Environment/Setting]** + **[Lighting/Mood]** + **[Style/Technical Details]**.
+
+**Specify the "Lens"**: You can add terms like "wide-angle lens" for landscapes or "shallow depth of field" (bokeh) to make your subject pop from the background.
+
+**Define the Light**: Lighting dictates the mood. Use descriptors like "soft diffused light," "dramatic chiaroscuro," "golden hour," or "neon-lit" to control the atmosphere.
+
+**Keep it Simple**: AI performs best when you provide one clear action or movement per prompt. If you need a long sequence, generate it in short, 5-to-10-second clips.
+
+**Order Matters**: Place your most important camera instruction (like "Slow dolly in") at the very beginning of your prompt, as AI models weigh the first few words most heavily.
+
+### Sample Prompts with Camera Movements/Angles
+
+```
+Slow dolly in on an elderly watchmaker sitting at a cluttered workbench, examining a tiny gear through a jeweler's loupe, warm candlelight, dust motes dancing in the air, hyper-realistic cinematic style
+```
+
+![](./images/video-gen-example-2.jpeg)
+
+---
+
+```
+Tracking shot moving parallel to a futuristic motorcycle speeding through a rain-slicked cyberpunk street at night, neon reflections on the ground, high-speed motion blur, cinematic sci-fi aesthetic.
+```
+
+![](./images/video-gen-example-3.jpeg)
+
+---
+
+```
+Crane up from a close-up of a single vibrant red rose in a garden to reveal an expansive, lush Victorian estate, soft morning mist, elegant and peaceful atmosphere, cinematic documentary style.
+```
+
+![](./images/video-gen-example-4.jpeg)
+
+---
+
+```
+Low-angle orbit around a triumphant mountain climber standing on a snowy peak, camera circling slowly to reveal the vast, jagged mountain range behind them, golden hour, epic scale, photorealistic.
+```
+
+![](./images/video-gen-example-5.jpeg)
+
+---
+
+```
+Handheld documentary-style footage, slightly shaky, following a street musician playing a cello in a bustling subway station, natural harsh fluorescent lighting, gritty urban texture, raw and authentic mood.
+```
+
+![](./images/video-gen-example-6.jpeg)
+
+---
+
+```
+Top-down 'God's eye' view of a professional chef expertly plating a colorful gourmet meal on a minimalist white ceramic plate, clean studio lighting, high-end commercial food photography style.
+```
+
+![](./images/video-gen-example-7.jpeg)
+
+---
+
+```
+Fast FPV drone dive starting from the top of a skyscraper, plummeting rapidly toward the busy city traffic below, weaving between buildings, vertigo-inducing, high-energy, crisp motion.
+```
+
+![](./images/video-gen-example-8.jpeg)
+
+---
+
+```
+Close-up, rack focus: start with a sharp focus on a dewdrop on a blade of grass in the foreground, then shift focus to a blurry dragonfly hovering in the background, soft morning sunlight, macro photography style.
+```
+
+![](./images/video-gen-example-9.jpeg)
+
+---
+
+```
+Slow, steady panoramic pan from left to right across a serene, crystal-clear turquoise beach at sunset, gentle waves lapping the shore, serene and calming vibe, high-definition travel vlog style.
+```
+
+![](./images/video-gen-example-10.jpeg)
+
+---
+
+## Image-to-Video Generation
+
+![](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/PhototoVideo_SS.width-1300.png)
+
+You can feed an image and ask the AI to generate a video based on that image. For example, you can provide an image of a landscape and ask the AI to create a video that shows the landscape changing over time, such as transitioning from day to night or showing different weather conditions.
