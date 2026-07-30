@@ -41,7 +41,6 @@ To open the following AI tools in a **NEW** browser tab, hold `CTRL` (`CMD` on M
 - [Qwen](https://chat.qwen.ai) - Conversational AI for various tasks
 - [Doubao](https://www.doubao.com) - Conversational AI for various tasks
 - [DeepSeek](https://www.deepseek.com) - Conversational AI for various tasks (**NOT** a multi-modal tool)
-
 - [LMArena](https://lmarena.ai) - Compare and explore different large language models.
 - [Notion AI](https://www.notion.com) - Note-taking and productivity app with AI features.
 
@@ -651,3 +650,32 @@ Slow, steady panoramic pan from left to right across a serene, crystal-clear tur
 ![](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/PhototoVideo_SS.width-1300.png)
 
 You can feed an image and ask the AI to generate a video based on that image. For example, you can provide an image of a landscape and ask the AI to create a video that shows the landscape changing over time, such as transitioning from day to night or showing different weather conditions.
+
+# Understanding Vibe Coding
+
+![](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Vibecoding_Hero.width-1300.png)
+
+Vibe coding is a new way of coding that uses AI to generate codes based on natural language prompts. With vibe coding, creators can write code in a more intuitive and creative way, without having to worry about programming syntax or technical details.
+
+Here are some professional vibe coding tools on the market
+
+- [Canva AI](https://www.canva.com/ai)
+- [Wix](https://www.wix.com/)
+- [Gemini](https://gemini.google.com)
+- [Google Sites](https://sites.google.com/) - Free website builder by Google, great for creating a class website or portfolio.
+- [Lovable](https://www.lovable.ai)
+- [Github Copilot](https://github.com/features/copilot)
+
+# Building Portfolio Website
+
+![](https://content-management-files.canva.com/d418dfbb-1ae9-4066-ad85-8f6b4fd718e8/websites_ogimage_2x.png)
+
+A portfolio website is a personal website that showcases your work, skills, and achievements. It serves as an online resume and a platform to present your projects, whether they are related to art, design, writing, programming, or any other field. A well-designed portfolio website can help you stand out to potential employers, clients, or collaborators.
+
+**A Sample Prompts for Portfolio Website Generation**
+
+```
+Create an extremely minimalist, high-end gallery vibe, similar to a contemporary art museum’s website. The vibe is quiet, sophisticated, and focused entirely on the work. Use an abundance of negative space (white or a very soft, warm beige). Typography should be very delicate and classic, perhaps a modern serif. Images and videos should be sparse but massive. The project layout should not be a dense grid; instead, it should be a single, slow-scrolling column where each project gets its own full screen, focusing on one beautiful dummy photos from https://picsum.photos/ at a time. It should feel calm, curated, and premium.
+```
+
+![](./images/portfolio-website-sample.jpeg)
